@@ -1,0 +1,36 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Dishwash",
+      "description": "Powerful dishwash gels that remove grease and stubborn stains while being gentle on hands. Available in multiple sizes with refreshing fragrances.",
+      "icon": "fas fa-water",
+      "image": "img/SKU_IMAGES/SKU_1_INDIVIDUAL/1.jpg",
+      "skus": [1, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": 2,
+      "name": "Floor Cleaner",
+      "description": "Universal floor cleaners effective on all surfaces - tiles, marble, wood, and vinyl. Leaves a natural shine with powerful disinfectant action.",
+      "icon": "fas fa-home",
+      "image": "img/SKU_IMAGES/SKU_9_INDIVIDUAL/1.jpg",
+      "skus": [9, 10, 11, 12, 13, 14, 15, 16, 17]
+    },
+    {
+      "id": 3,
+      "name": "Toilet Cleaner",
+      "description": "Ultra-powerful toilet cleaners that kill 99.9% germs and bacteria. Removes stubborn stains and leaves toilets sparkling clean and hygienic.",
+      "icon": "fas fa-toilet",
+      "image": "img/SKU_IMAGES/SKU_18_INDIVIDUAL/1.jpg",
+      "skus": [18, 19, 20, 21, 22, 23]
+    },
+    {
+      "id": 4,
+      "name": "Glass Cleaner",
+      "description": "Streak-free glass cleaners for windows, mirrors, and glass surfaces. Quick-drying formula leaves crystal-clear shine with no residue.",
+      "icon": "fas fa-gem",
+      "image": "img/SKU_IMAGES/SKU_24_INDIVIDUAL/1.jpg",
+      "skus": [24, 25, 26, 27, 28, 29]
+    }
+  ]
+}

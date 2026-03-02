@@ -1,0 +1,178 @@
+{
+  "products": [
+    {
+      "sku": 1,
+      "title": "QualiClean Dishwash Gel - 250ml",
+      "category": "Dishwash",
+      "keywords": ["dishwash", "gel", "250ml", "citrus", "grease remover", "gentle"]
+    },
+    {
+      "sku": 2,
+      "title": "QualiClean Dishwash Gel – 500ml",
+      "category": "Dishwash",
+      "keywords": ["dishwash", "gel", "500ml", "citrus", "grease remover", "gentle"]
+    },
+    {
+      "sku": 3,
+      "title": "QualiClean Dishwash Gel – 900ml",
+      "category": "Dishwash",
+      "keywords": ["dishwash", "gel", "900ml", "citrus", "bonus", "grease remover"]
+    },
+    {
+      "sku": 4,
+      "title": "QualiClean Dishwash Gel – 5 Litre",
+      "category": "Dishwash",
+      "keywords": ["dishwash", "gel", "5L", "5 litre", "bulk", "refill", "citrus"]
+    },
+    {
+      "sku": 5,
+      "title": "QualiClean Dishwash Gel - 250ml Fragrance-Free",
+      "category": "Dishwash",
+      "keywords": ["dishwash", "gel", "250ml", "fragrance-free", "neutral", "gentle"]
+    },
+    {
+      "sku": 6,
+      "title": "QualiClean Dishwash Gel – 500ml Fragrance-Free",
+      "category": "Dishwash",
+      "keywords": ["dishwash", "gel", "500ml", "fragrance-free", "neutral", "sensitive"]
+    },
+    {
+      "sku": 7,
+      "title": "QualiClean Dishwash Gel – 900ml Fragrance-Free",
+      "category": "Dishwash",
+      "keywords": ["dishwash", "gel", "900ml", "fragrance-free", "bonus", "neutral"]
+    },
+    {
+      "sku": 8,
+      "title": "QualiClean Dishwash Gel – 5 Litre Fragrance-Free",
+      "category": "Dishwash",
+      "keywords": ["dishwash", "gel", "5L", "bulk", "refill", "fragrance-free"]
+    },
+    {
+      "sku": 9,
+      "title": "QualiClean Floor Cleaner – 500ml",
+      "category": "Floor Cleaner",
+      "keywords": ["floor", "cleaner", "500ml", "tiles", "marble", "wood", "citrus"]
+    },
+    {
+      "sku": 10,
+      "title": "QualiClean Floor Cleaner – 1 Litre",
+      "category": "Floor Cleaner",
+      "keywords": ["floor", "cleaner", "1L", "tiles", "marble", "disinfectant", "citrus"]
+    },
+    {
+      "sku": 11,
+      "title": "QualiClean Floor Cleaner – 5 Litre",
+      "category": "Floor Cleaner",
+      "keywords": ["floor", "cleaner", "5L", "bulk", "refill", "tiles", "disinfectant"]
+    },
+    {
+      "sku": 12,
+      "title": "QualiClean Floor Cleaner – 500ml Floral",
+      "category": "Floor Cleaner",
+      "keywords": ["floor", "cleaner", "500ml", "floral", "garden", "fragrance"]
+    },
+    {
+      "sku": 13,
+      "title": "QualiClean Floor Cleaner – 1 Litre Floral",
+      "category": "Floor Cleaner",
+      "keywords": ["floor", "cleaner", "1L", "floral", "garden", "fragrance"]
+    },
+    {
+      "sku": 14,
+      "title": "QualiClean Floor Cleaner – 5 Litre Floral",
+      "category": "Floor Cleaner",
+      "keywords": ["floor", "cleaner", "5L", "bulk", "floral", "fragrance"]
+    },
+    {
+      "sku": 15,
+      "title": "QualiClean Floor Cleaner – 500ml Fragrance-Free",
+      "category": "Floor Cleaner",
+      "keywords": ["floor", "cleaner", "500ml", "fragrance-free", "neutral", "sensitive"]
+    },
+    {
+      "sku": 16,
+      "title": "QualiClean Floor Cleaner – 1 Litre Fragrance-Free",
+      "category": "Floor Cleaner",
+      "keywords": ["floor", "cleaner", "1L", "fragrance-free", "neutral", "hospital"]
+    },
+    {
+      "sku": 17,
+      "title": "QualiClean Floor Cleaner – 5 Litre Fragrance-Free",
+      "category": "Floor Cleaner",
+      "keywords": ["floor", "cleaner", "5L", "bulk", "fragrance-free", "hospital"]
+    },
+    {
+      "sku": 18,
+      "title": "QualiClean Toilet Cleaner – 500ml",
+      "category": "Toilet Cleaner",
+      "keywords": ["toilet", "cleaner", "500ml", "disinfectant", "sparkle", "stains"]
+    },
+    {
+      "sku": 19,
+      "title": "QualiClean Toilet Cleaner – 1 Litre",
+      "category": "Toilet Cleaner",
+      "keywords": ["toilet", "cleaner", "1L", "disinfectant", "powerful", "stains"]
+    },
+    {
+      "sku": 20,
+      "title": "QualiClean Toilet Cleaner – 5 Litre",
+      "category": "Toilet Cleaner",
+      "keywords": ["toilet", "cleaner", "5L", "bulk", "disinfectant", "powerful"]
+    },
+    {
+      "sku": 21,
+      "title": "QualiClean Toilet Cleaner – 500ml Fragrance-Free",
+      "category": "Toilet Cleaner",
+      "keywords": ["toilet", "cleaner", "500ml", "fragrance-free", "neutral", "disinfectant"]
+    },
+    {
+      "sku": 22,
+      "title": "QualiClean Toilet Cleaner – 1 Litre Fragrance-Free",
+      "category": "Toilet Cleaner",
+      "keywords": ["toilet", "cleaner", "1L", "fragrance-free", "hospital", "disinfectant"]
+    },
+    {
+      "sku": 23,
+      "title": "QualiClean Toilet Cleaner – 5 Litre Fragrance-Free",
+      "category": "Toilet Cleaner",
+      "keywords": ["toilet", "cleaner", "5L", "bulk", "fragrance-free", "hospital"]
+    },
+    {
+      "sku": 24,
+      "title": "QualiClean Glass Cleaner – 500ml",
+      "category": "Glass Cleaner",
+      "keywords": ["glass", "cleaner", "500ml", "windows", "mirrors", "streak-free", "crystal"]
+    },
+    {
+      "sku": 25,
+      "title": "QualiClean Glass Cleaner – 1 Litre",
+      "category": "Glass Cleaner",
+      "keywords": ["glass", "cleaner", "1L", "windows", "mirrors", "streak-free"]
+    },
+    {
+      "sku": 26,
+      "title": "QualiClean Glass Cleaner – 5 Litre",
+      "category": "Glass Cleaner",
+      "keywords": ["glass", "cleaner", "5L", "bulk", "windows", "mirrors", "professional"]
+    },
+    {
+      "sku": 27,
+      "title": "QualiClean Glass Cleaner – 500ml Fragrance-Free",
+      "category": "Glass Cleaner",
+      "keywords": ["glass", "cleaner", "500ml", "fragrance-free", "neutral", "streak-free"]
+    },
+    {
+      "sku": 28,
+      "title": "QualiClean Glass Cleaner – 1 Litre Fragrance-Free",
+      "category": "Glass Cleaner",
+      "keywords": ["glass", "cleaner", "1L", "fragrance-free", "neutral", "streak-free"]
+    },
+    {
+      "sku": 29,
+      "title": "QualiClean Glass Cleaner – 5 Litre Fragrance-Free",
+      "category": "Glass Cleaner",
+      "keywords": ["glass", "cleaner", "5L", "bulk", "fragrance-free", "professional"]
+    }
+  ]
+}
